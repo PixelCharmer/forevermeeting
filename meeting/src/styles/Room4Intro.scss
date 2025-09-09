@@ -1,0 +1,47 @@
+.room4intro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0e0e0e;
+    color: #f2f2f2;
+    height: 100vh;
+    padding: 2rem;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.intro-box {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid #444;
+    padding: 2rem;
+    border-radius: 12px;
+    max-width: 600px;
+    text-align: center;
+    box-shadow: 0 0 20px #000;
+
+    h1 {
+        margin-bottom: 1rem;
+        font-size: 2rem;
+        color: #00ffee;
+    }
+
+    p {
+        margin: 1rem 0;
+        font-size: 1.1rem;
+        line-height: 1.5;
+    }
+
+    button {
+        margin-top: 1.5rem;
+        padding: 0.75rem 2rem;
+        font-size: 1rem;
+        background-color: #00ffee;
+        color: #111;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+
+        &:hover {
+            background-color: #00bbcc;
+        }
+    }
+}
