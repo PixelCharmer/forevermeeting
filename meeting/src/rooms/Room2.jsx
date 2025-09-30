@@ -184,10 +184,10 @@ const Room2 = () => {
 
             {/* Hint Nodes */}
             <div className="hint-node node1" onClick={() => toggleHint('hint1', 'The boss loves the emoji that reminds him of the his childhood')}></div>
-            <div className="hint-node node2" onClick={() => toggleHint('hint2', 'The boss is  a sucker for anything that makes his eyes water from laughter.')}></div>
+            <div className="hint-node node2" onClick={() => toggleHint('hint2', 'The boss can not spell. He always adds three to each letter. Please fix his spell error.')}></div>
             <div className="hint-node node3" onClick={() => toggleHint('hint3', 'Pretty sure 🐲 annoyed the boss during the last sync.')}></div>
             <div className="hint-node node4" onClick={() => toggleHint('hint4', 'Shine something up high so the boss wont see you crawl to the vent')}></div>
-            <div className="hint-node node5" onClick={() => toggleHint('hint5', 'Try combining everyday objects. The boss is easily distracted by lasers & techy stuff.')}></div>
+            <div className="hint-node node5" onClick={() => toggleHint('hint5', 'Try combining everyday objects. The boss is easily distracted by lasers & binding stuff.')}></div>
         </div>
     );
 };
